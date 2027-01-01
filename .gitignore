@@ -1,0 +1,27 @@
+# Secrets / env
+.env
+**/.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Node / frontend
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Data / vector store
+qdrant_data/
+backend/qdrant_data/
+backend/uploads/
+
+# Local embedding model weights
+backend/models/
+
+# OS / editor
+.DS_Store
+*.log
